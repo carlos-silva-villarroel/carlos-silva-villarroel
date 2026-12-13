@@ -8,4 +8,4 @@ Más de 20 años liderando equipos y operaciones en aeropuertos, transporte, tel
 
 **Proyecto destacado:** Antena Segura 3D, una calculadora y simulador 3D que verifica la distancia de una antena y el alcance de su señal Wi‑Fi. Demostración disponible a solicitud.
 
-📫 csilva21@gmail.com · LinkedIn: https://www.linkedin.com/in/carlos-silva-villarroel/
+📫 csilvav21@gmail.com · LinkedIn: https://www.linkedin.com/in/carlos-silva-villarroel/
